@@ -1,16 +1,21 @@
-## Hi there 👋
+# Greetings, I'm Pegbod472 💡
 
-<!--
-**Pegbod472/Pegbod472** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · TypeScript
 
-Here are some ideas to get you started:
+> Good morning! Product engineer | Go & PostgreSQL | astronomy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ Into yoga and manga
+- 🎯 Interested in web performance and open source
+- 🧪 Exploring side projects
+- 🔨 Building a notes app
+- 📚 Learning Go and Rust
+- Learning Korean
+- Kotlin & Android
+- Rust & Linux
+- C & Linux
+- C++ & Python
+- Python, Go & Rust
+- Haskell
+- Python & Django
+- web performance
+- open source
